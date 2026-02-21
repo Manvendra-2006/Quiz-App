@@ -1,0 +1,13 @@
+li {
+  background-color: #f8f9fa;
+}
+
+.correct {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.wrong {
+  background-color: #f44336;
+  color: white;
+}
