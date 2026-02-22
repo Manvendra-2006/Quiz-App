@@ -1,5 +1,7 @@
 import React, { useContext, useRef, useState } from 'react'
 import { AuthContext } from '../AuthContext/AuthProvider'
+
+
 const optionStyle = {
   padding: "12px",
   borderRadius: "10px",
@@ -46,10 +48,12 @@ function next(){
   setindex(index+1)
   setquestion(Data[index+1])
   setlock(true)
+ 
   option_array.map((option)=>{
     option.current.classList.remove("correct")
     option.current.classList.remove("wrong")    
   })
+   
 }
 function restart(){
   setindex(0)
@@ -57,6 +61,7 @@ function restart(){
   setlock(false)
   setresult(false)
 }
+
   // return (
   //   <div style={{ height: "100vh", width: "100%", display: "flex", justifyContent: "center", alignItems: "center" }}>
   //     <div style={{ height: "500px", width: "500px", border: "2px solid black", display: "flex", justifyContent: "center", alignItems: "center", flexDirection: "column" }}>
@@ -186,9 +191,10 @@ function restart(){
             </li>
 
           </ul>
-
-          <button
+          
+   <button
             onClick={next}
+            
             style={{
               marginTop: "25px",
               padding: "10px 40px",
@@ -202,6 +208,8 @@ function restart(){
             }}>
             Next
           </button>
+               
+       
 
           <p style={{
             marginTop: "15px",
